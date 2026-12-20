@@ -128,6 +128,7 @@ análisis de datos
 
 Geoanalítica para toma de decisiones 
 
+**Metolodogia SCRUM**
 ---
 
 ## IDIOMAS
