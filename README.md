@@ -1,81 +1,81 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,45:1C4966,100:2C5364&height=230&section=header&text=HARRY%20JARAMILLO&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20DEVELOPMENT%20%7C%20DATA%20%7C%20INTELLIGENT%20AUTOMATION&descAlignY=58&descSize=13" width="100%" />
+<!-- BANNER LLAMATIVO ESTILO VENOM NEÓN -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0221,30:540D6E,65:F72585,100:4CC9F0&height=260&section=header&text=HARRY%20JARAMILLO&fontSize=56&fontColor=FFFFFF&fontAlignY=38&animation=scaleIn&stroke=0D0221&strokeWidth=2&desc=FULL%20STACK%20%7C%20DATA%20ANALYTICS%20%7C%20AI%20AUTOMATION&descAlignY=60&descSize=16" width="100%" />
+
+<!-- SUBTÍTULO ANIMADO -->
+<a href="https://github.com/jaramilloharry94-dotcom">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=F72585&center=true&vCenter=true&width=720&lines=Desarrollador+Full+Stack+%F0%9F%92%BB;Analista+de+Datos+%26+Business+Intelligence+%F0%9F%93%8A;Automatizaci%C3%B3n+Inteligente+%26+Agentes+de+IA+%F0%9F%A4%96;Transformando+ideas+en+software+y+datos+en+valor+%E2%9A%A1" alt="Typing SVG" />
+</a>
 
 <br/>
 
-# Harry Jaramillo Pérez
-
-### Desarrollador Full Stack | Analista de Datos | Automatización Inteligente
-
-Desarrollo soluciones tecnológicas, optimizo procesos y transformo información en valor.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/harry-jaramillo-a0a0ab2a2/">
-<img src="https://img.shields.io/badge/LINKEDIN-1C4966?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:jaramilloharry94@gmail.com">
-<img src="https://img.shields.io/badge/CORREO-2C5364?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Software%20Development-0B132B?style=flat-square" />
-<img src="https://img.shields.io/badge/Data%20Analysis-1C4966?style=flat-square" />
-<img src="https://img.shields.io/badge/AI%20%26%20Automation-2C5364?style=flat-square" />
+<!-- CONTACTO DIRECTO -->
+<p>
+  <a href="https://www.linkedin.com/in/harry-jaramillo-a0a0ab2a2/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:jaramilloharry94@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-4CC9F0?style=for-the-badge&logoColor=0D0221" alt="Disponible para proyectos" />
+</p>
 
 </div>
 
 ---
 
-## PERFIL PROFESIONAL
+##  Sobre mí
 
-Soy desarrollador de software y analista de datos, interesado en crear soluciones tecnológicas que permitan resolver problemas reales, optimizar procesos y aprovechar el potencial de la información.
+Soy **Harry Jaramillo Pérez**, desarrollador de software, soporte TI y analista de datos enfocado en construir soluciones tecnológicas que resuelven problemas reales, automatizan procesos repetitivos y convierten información en decisiones estratégicas.
 
-Trabajo con diferentes lenguajes de programación, tecnologías de desarrollo web y herramientas de análisis de datos. Me interesa especialmente la integración entre software, inteligencia artificial y automatización de procesos.
-
-Mi enfoque combina pensamiento analítico, desarrollo tecnológico y una visión orientada a generar soluciones funcionales que aporten valor.
+|  Aspecto |  Enfoque |
+| :--- | :--- |
+| **Rol Principal** | Full Stack Developer · Analista de Datos · Automatización con IA y soporte TI|
+| **Especialidad** | Aplicaciones web escalables, agentes de IA y dashboards en Power BI |
+| **Idiomas** | Español (Nativo) · Inglés (Nivel B2) |
+| **Filosofía** | Software funcional + Automatización inteligente + Datos y tomas de decisiones |
+| **Disponibilidad** | Abierto a proyectos tecnológicos, colaboraciones y nuevas oportunidades |
 
 ---
 
-## ÁREAS DE ESPECIALIZACIÓN
+##  Áreas de Especialización
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-<h3 align="center">Desarrollo de Software</h3>
+<h3 align="center"> Desarrollo de Software</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/FULL%20STACK-1C4966?style=flat-square" />
+  <img src="https://img.shields.io/badge/FULL%20STACK-4CC9F0?style=for-the-badge&logo=react&logoColor=0D0221" />
 </p>
 
-Diseño y desarrollo de aplicaciones, soluciones web y sistemas de software, trabajando tanto en la lógica de negocio como en la experiencia e interfaz de usuario.
+Diseño y construcción de aplicaciones web y sistemas a medida, integrando arquitectura de **backend**, bases de datos e interfaces modernas enfocadas en la experiencia de usuario.
 
 </td>
 <td width="33%" valign="top">
 
-<h3 align="center">Automatización e IA</h3>
+<h3 align="center"> Automatización e IA</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/INTELLIGENT%20WORKFLOWS-1C4966?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI%20WORKFLOWS-F72585?style=for-the-badge&logo=anthropic&logoColor=white" />
 </p>
 
-Diseño y orquestación de flujos de trabajo inteligentes mediante herramientas como Claude y agentes de IA, conectando procesos para reducir tareas repetitivas y mejorar la productividad.
+Orquestación de flujos de trabajo inteligentes mediante **Claude** y agentes de IA, conectando procesos clave para eliminar tareas repetitivas y multiplicar la productividad.
 
 </td>
 <td width="33%" valign="top">
 
-<h3 align="center">Análisis de Datos</h3>
+<h3 align="center"> Análisis de Datos</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/BUSINESS%20INTELLIGENCE-1C4966?style=flat-square" />
+  <img src="https://img.shields.io/badge/DATA%20%26%20BI-FFD166?style=for-the-badge&logo=powerbi&logoColor=0D0221" />
 </p>
 
-Gestión de bases de datos, análisis de información y construcción de dashboards en Power BI para facilitar la interpretación de datos y apoyar la toma de decisiones.
+Modelado y gestión de bases de datos junto con el diseño de dashboards interactivos en **Power BI** para facilitar la interpretación de datos y respaldar decisiones de negocio.
 
 </td>
 </tr>
@@ -83,123 +83,30 @@ Gestión de bases de datos, análisis de información y construcción de dashboa
 
 ---
 
-## TECNOLOGÍAS Y HERRAMIENTAS
+##  Stack Tecnológico
 
-### Lenguajes de programación
+<div align="center">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,cpp,php,html&theme=dark" />
+### Lenguajes de Programación
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,php,js,html,css&theme=dark" alt="Lenguajes" />
 </p>
 
-### Desarrollo y herramientas
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+### Frameworks, Entorno y DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=react,django,git,github,vscode,docker&theme=dark" alt="Frameworks y herramientas" />
 </p>
 
-### Datos, inteligencia artificial y automatización
-
-<p align="left">
-<img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/CLAUDE-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/AI%20AGENTS-203A43?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/WORKFLOW%20AUTOMATION-203A43?style=for-the-badge&logo=githubactions&logoColor=white" />
+### Datos, IA y Automatización
+<p>
+  <img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/POWER%20QUERY-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/CLAUDE-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20AGENTS-F72585?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/WORKFLOW%20AUTOMATION-4CC9F0?style=for-the-badge&logo=githubactions&logoColor=0D0221" />
 </p>
 
-También trabajo con diferentes frameworks y herramientas de gestión de bases de datos, adaptándome a los requerimientos y necesidades de cada proyecto.
-
----
-
-## FORMACIÓN ACADÉMICA
-
-**Universidad del Valle**
-
-Desarrollo de Software.
-
-**Centro Cultural Colombo Americano**
-
-Inglés — Nivel B2.
-
-**Microsoft**
-
-análisis de datos 
-
-**Mintic**
-
-Geoanalítica para toma de decisiones 
-
-**Metolodogia SCRUM**
-
----
-
-## IDIOMAS
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/ENGLISH-B2-2C5364?style=for-the-badge&logo=googletranslate&logoColor=white" />
-
-**Inglés — Nivel B2**
-
-Centro Cultural Colombo Americano
-
 </div>
 
 ---
 
-## ACTIVIDAD EN GITHUB
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/jaramilloharry94-dotcom/jaramilloharry94-dotcom/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animación de contribuciones de GitHub" />
-
-</div>
-
----
-
-## ENFOQUE PROFESIONAL
-
-Creo que la tecnología tiene su mayor valor cuando permite solucionar problemas, simplificar actividades y generar resultados.
-
-Mi interés profesional se concentra en la integración de tres áreas:
-
-<div align="center">
-
-### SOFTWARE DEVELOPMENT
-
-### +
-
-### INTELLIGENT AUTOMATION
-
-### +
-
-### DATA ANALYSIS
-
-</div>
-
-Me gusta aprender, experimentar con nuevas herramientas y convertir ideas en soluciones que tengan una utilidad real.
-
----
-
-## CONTACTO
-
-<div align="center">
-
-Estoy abierto a conectar con profesionales, participar en proyectos tecnológicos y explorar nuevas oportunidades de crecimiento.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/harry-jaramillo-a0a0ab2a2/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:jaramilloharry94@gmail.com">
-<img src="https://img.shields.io/badge/CORREO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Transformando ideas en software, procesos en automatización y datos en decisiones.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:1C4966,100:0B132B&height=120&section=footer" width="100%" />
-
-</div>
